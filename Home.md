@@ -34,10 +34,10 @@ In Calibre, the custom column Content Rating has a lookup name `content_rating`
 <div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/blob/main/docs/CalibreParentalRating.png?raw=true" width="50%" height="auto"></div>
 
 In Jellyfin, add `content_rating` to Parental Rating
-<div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/tree/main/docs/JellyfinParentalRating.png" width="50%" height="auto"></div>
+<div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/blob/main/docs/JellyfinParentalRating.png?raw=true" width="50%" height="auto"></div>
 
 After refreshing the metadata, the Book page has a Parental Rating
-<div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/tree/main/docs/JellyfinComic.png" style="max-width:75%"></div>
+<div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/blob/main/docs/JellyfinComic.png?raw=true" style="max-width:75%"></div>
 </div>
 
 #### Jellyfin Metadata
