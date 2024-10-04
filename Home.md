@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/AshleyDeo/jellyfin-plugin-calibre/main/manifes
 <br>Custom Data: Place the **Lookup name** of any custom columns created in Calibre into the section as long as it has **NO CODE**. Multiple columns can be added except for ratings.
 <div style="margin:0;">
 
-<h4>Example:</h5>
+**Example:**
 <div style="margin-left:1.5rem;">
 
 In Calibre, the custom column Content Rating has a lookup name `content_rating`
