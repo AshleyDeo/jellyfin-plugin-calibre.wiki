@@ -64,7 +64,7 @@ After refreshing the metadata, the Book page has a Parental Rating
 * Parses only user created columns
 * Can **NOT** parse columns with code
 
-#### Optimal Setup:
+#### Optimal Setup
 * Genres: Make a custom column for genres
 * Tags: Make a custom column for tags
 * Person: Calibre column type is "Comma-separated text, like tags, shown in the Tag browser" and Names checked
