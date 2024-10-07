@@ -40,7 +40,11 @@ After refreshing the metadata, the Book page has a Parental Rating
 <div><img src="https://github.com/AshleyDeo/jellyfin-plugin-calibre/blob/main/docs/JellyfinComic.png?raw=true" style="max-width:75%"></div>
 </div>
 
-#### Jellyfin Metadata
+#### Limitations
+* Parses only user created columns
+* Can **NOT** parse columns with code
+
+### Jellyfin Metadata
 - `Genres` : Genre list (`default` takes `<dc:subject>` from opf or lookup name: `tags`)
 - `Tags` : Tag list (`default` takes `<dc:subject>` from opf or lookup name: `tags`)
 - `Artists` : Person [Music/Audio/Sometimes art] (`default` takes `opf:role="art"` role from opf)
@@ -60,11 +64,7 @@ After refreshing the metadata, the Book page has a Parental Rating
 - `Community Rating` : Rating[Number/String] (Can take only one column)
 - `Custom Rating` : Rating[Number/String] (Can take only one column)
 
-#### Limitations
-* Parses only user created columns
-* Can **NOT** parse columns with code
-
-#### Optimal Setup
+### Optimal Setup
 * Genres: Make a custom column for genres
 * Tags: Make a custom column for tags
 * Person: Calibre column type is "Comma-separated text, like tags, shown in the Tag browser" and Names checked
